@@ -154,11 +154,10 @@ const Homepage = () => {
       <div className="hero-container">
         <div className="hero-grid">
           <div>
-            <p className="font-semibold hero-fade-up hero-delay-1" style={{ fontFamily: 'Inter, sans-serif', fontSize: '1.15rem', color: '#1fa868', lineHeight: 1.8, letterSpacing: 'normal', marginBottom: '12px' }}>Built for liquor stores and neighborhood markets.</p>
+            <p className="font-semibold hero-fade-up hero-delay-1" style={{ fontSize: '1.15rem', color: '#1fa868', lineHeight: 1.8, letterSpacing: 'normal', marginBottom: '12px' }}>Built for liquor stores and neighborhood markets.</p>
             <h1
               className="hero-title mb-6 text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-4xl md:text-5xl md:leading-[1.1] hero-fade-up hero-delay-2"
               style={{
-                fontFamily: 'Nunito, sans-serif',
                 background: 'linear-gradient(to right, #4B36BF, #568EF5)',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
@@ -176,7 +175,7 @@ const Homepage = () => {
               alt="A2Z POS System"
               className="mx-auto mb-6 block w-full max-w-[460px] hero-fade-up hero-delay-3 lg:hidden"
             />
-            <p className="hero-fade-up hero-delay-3" style={{ fontFamily: 'Inter, sans-serif', fontSize: '1.15rem', fontWeight: 400, color: '#4b5563', lineHeight: 1.8, letterSpacing: 'normal', maxWidth: '32rem', marginBottom: '32px' }}>
+            <p className="hero-fade-up hero-delay-3" style={{ fontSize: '1.15rem', fontWeight: 400, color: '#4b5563', lineHeight: 1.8, letterSpacing: 'normal', maxWidth: '32rem', marginBottom: '32px' }}>
               One platform for POS, inventory, suppliers, payments, and reporting. Always know what you have, what you're making, and what to do next.
             </p>
             <div className="flex flex-col sm:flex-row hero-fade-up hero-delay-4" style={{ gap: '16px', marginBottom: '0' }}>
@@ -184,7 +183,6 @@ const Homepage = () => {
                 onClick={openDemoModal}
                 className="hero-btn-primary text-center"
                 style={{
-                  fontFamily: 'Inter, sans-serif',
                   fontSize: '0.95rem',
                   fontWeight: 700,
                   color: '#ffffff',
@@ -203,7 +201,6 @@ const Homepage = () => {
                 onClick={() => { const el = document.getElementById('video-demo-player'); if (el) { const offset = 200; window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' }); } }}
                 className="hero-btn-outline text-center"
                 style={{
-                  fontFamily: 'Inter, sans-serif',
                   fontSize: '0.95rem',
                   fontWeight: 600,
                   color: '#4541be',
@@ -225,9 +222,9 @@ const Homepage = () => {
           </div>
         </div>
         <div className="hero-fade-up hero-delay-6" style={{ display: 'flex', flexWrap: 'wrap', gap: '24px', marginTop: '24px' }}>
-          <span style={{ display: 'flex', alignItems: 'center', gap: '6px', fontFamily: 'Inter, sans-serif', fontSize: '0.875rem', fontWeight: 500, color: '#687282' }}><CheckCircle style={{ width: '16px', height: '16px', color: '#1fa868' }} /> Built for Liquor Stores & Neighborhood Markets</span>
-          <span style={{ display: 'flex', alignItems: 'center', gap: '6px', fontFamily: 'Inter, sans-serif', fontSize: '0.875rem', fontWeight: 500, color: '#687282' }}><CheckCircle style={{ width: '16px', height: '16px', color: '#1fa868' }} /> Dedicated onboarding, start to finish</span>
-          <span style={{ display: 'flex', alignItems: 'center', gap: '6px', fontFamily: 'Inter, sans-serif', fontSize: '0.875rem', fontWeight: 500, color: '#687282' }}><CheckCircle style={{ width: '16px', height: '16px', color: '#1fa868' }} /> Built by a team that knows your industry</span>
+          <span style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.875rem', fontWeight: 500, color: '#687282' }}><CheckCircle style={{ width: '16px', height: '16px', color: '#1fa868' }} /> Built for Liquor Stores & Neighborhood Markets</span>
+          <span style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.875rem', fontWeight: 500, color: '#687282' }}><CheckCircle style={{ width: '16px', height: '16px', color: '#1fa868' }} /> Dedicated onboarding, start to finish</span>
+          <span style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.875rem', fontWeight: 500, color: '#687282' }}><CheckCircle style={{ width: '16px', height: '16px', color: '#1fa868' }} /> Built by a team that knows your industry</span>
         </div>
       </div>
     </section>
