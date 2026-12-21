@@ -1,0 +1,35 @@
+# Line-ending policy.
+#
+# Every text file is stored in git as LF and checked out as LF on every
+# platform, so this no longer depends on each machine's core.autocrlf.
+#
+# This is not only tidiness: `gatsby build` rewrites src/data/*.json with LF
+# (see gatsby-node.js `onPreBootstrap`). When git checks those files out as
+# CRLF, every build leaves them showing as modified in `git status` even though
+# `git diff` reports no change, because the content is identical once converted.
+# Netlify builds on Linux, where these files are LF anyway.
+#
+# Every text blob in this repo was already LF when this file was added, so it
+# introduces no renormalisation diff.
+
+* text=auto eol=lf
+
+# Generated at build time — these must stay LF to match what the build writes.
+src/data/*.json text eol=lf
+
+# Windows-only tooling, left as CRLF.
+*.ps1 text eol=crlf
+
+# Binary: never convert, never diff as text.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.webp binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.eot   binary
+*.zip binary
+*.pdf binary
