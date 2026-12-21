@@ -1,4 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+/* Self-hosted Plus Jakarta Sans (@fontsource, already a dependency) instead of a
+   render-blocking request to fonts.googleapis.com. These two files cover every
+   weight for the latin + latin-ext subsets with font-display: swap; the browser
+   downloads only the weights and ranges a page actually uses. */
+@import "@fontsource/plus-jakarta-sans/latin.css";
+@import "@fontsource/plus-jakarta-sans/latin-ext.css";
 
 @tailwind base;
 @tailwind components;
